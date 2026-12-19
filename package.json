@@ -1,0 +1,41 @@
+{
+  "name": "apps-script-fakes",
+  "version": "0.0.0",
+  "description": "In-memory fakes of Google Apps Script services (Spreadsheet, Properties, Cache, Lock, Mail, Drive, Utilities and more) for local Node tests, with documented limits, OAuth scope enforcement and failure injection. Not the Google runtime.",
+  "main": "index.js",
+  "files": [
+    "index.js",
+    "lib/",
+    "docs/",
+    "README.md",
+    "CONFORMANCE.md"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "example": "node examples/run.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DynamicShots/apps-script-fakes.git"
+  },
+  "homepage": "https://github.com/DynamicShots/apps-script-fakes#readme",
+  "bugs": {
+    "url": "https://github.com/DynamicShots/apps-script-fakes/issues"
+  },
+  "keywords": [
+    "google-apps-script",
+    "apps-script",
+    "testing",
+    "mock",
+    "fake",
+    "clasp"
+  ],
+  "author": "Karthick P S",
+  "license": "MIT",
+  "private": true,
+  "dependencies": {},
+  "devDependencies": {}
+}
